@@ -1,43 +1,125 @@
 {
-  "updated_at": "2026-11-22T23:24:31.054360+00:00",
+  "updated_at": "2026-11-28T23:08:45.733393+00:00",
   "keywords": [
     {
-      "keyword": "チニング 秋 チヌ ワーム",
+      "keyword": "PEライン 劣化 見分け 交換",
       "intent": "F",
-      "score": 97.7,
-      "status": "done",
-      "source": "seasonal_seed",
-      "competition": "medium",
-      "cluster": "method",
+      "score": 128.8,
+      "status": "pending",
+      "source": "curated_seed",
+      "competition": "low",
+      "cluster": "review",
       "fingerprint": [
-        "lure"
+        "line"
       ],
-      "trend_fetched_at": "2026-11-24T08:41:50.916185+00:00",
-      "published_at": "2026-11-24T08:44:04.975147+00:00",
-      "post_url": "https://growfolio-note.com/chinning-futtu-evening-worm-autumn/"
+      "serp": {
+        "authority_hits": 0,
+        "opportunity_hits": 4,
+        "opportunity_ratio": 0.5
+      }
     },
     {
-      "keyword": "船 ライフジャケット 義務",
-      "intent": "F",
-      "score": 97.7,
-      "status": "done",
-      "source": "serp_related",
-      "competition": "medium",
-      "cluster": "other",
-      "fingerprint": [],
-      "trend_fetched_at": "2026-11-27T06:59:55.107454+00:00",
-      "published_at": "2026-11-27T07:02:48.208646+00:00",
-      "post_url": "https://growfolio-note.com/boat-lifejacket-obligation-guide/"
-    },
-    {
-      "keyword": "漁師 ライフジャケット 義務",
-      "intent": "F",
-      "score": 97.7,
+      "keyword": "エギング 仕掛け 初心者",
+      "intent": "C",
+      "score": 125.6,
       "status": "pending",
       "source": "serp_related",
       "competition": "medium",
-      "cluster": "other",
-      "fingerprint": []
+      "cluster": "method",
+      "fingerprint": [
+        "eging"
+      ],
+      "serp": {
+        "authority_hits": 0,
+        "opportunity_hits": 0,
+        "opportunity_ratio": 0.0
+      }
+    },
+    {
+      "keyword": "しまい込んだ リール 点検 ポイント",
+      "intent": "F",
+      "score": 119.9,
+      "status": "pending",
+      "source": "curated_seed",
+      "competition": "medium",
+      "cluster": "prep",
+      "fingerprint": [
+        "reel"
+      ],
+      "serp": {
+        "authority_hits": 0,
+        "opportunity_hits": 1,
+        "opportunity_ratio": 0.11
+      }
+    },
+    {
+      "keyword": "エギング シャクリ いらない",
+      "intent": "F",
+      "score": 117.7,
+      "status": "pending",
+      "source": "serp_related",
+      "competition": "low",
+      "cluster": "method",
+      "fingerprint": [
+        "eging"
+      ],
+      "serp": {
+        "authority_hits": 1,
+        "opportunity_hits": 2,
+        "opportunity_ratio": 0.25
+      }
+    },
+    {
+      "keyword": "ブランク バス釣り 再開 ロッド",
+      "intent": "F",
+      "score": 116.8,
+      "status": "pending",
+      "source": "curated_seed",
+      "competition": "medium",
+      "cluster": "method",
+      "fingerprint": [
+        "bass",
+        "rod"
+      ],
+      "serp": {
+        "authority_hits": 1,
+        "opportunity_hits": 1,
+        "opportunity_ratio": 0.11
+      }
+    },
+    {
+      "keyword": "エギング 初めて 再開 エギ 数",
+      "intent": "F",
+      "score": 116.8,
+      "status": "pending",
+      "source": "curated_seed",
+      "competition": "medium",
+      "cluster": "method",
+      "fingerprint": [
+        "eging"
+      ],
+      "serp": {
+        "authority_hits": 1,
+        "opportunity_hits": 1,
+        "opportunity_ratio": 0.12
+      }
+    },
+    {
+      "keyword": "ルアー タックル ブランク 再開",
+      "intent": "F",
+      "score": 112.8,
+      "status": "pending",
+      "source": "curated_seed",
+      "competition": "medium",
+      "cluster": "review",
+      "fingerprint": [
+        "lure"
+      ],
+      "serp": {
+        "authority_hits": 1,
+        "opportunity_hits": 0,
+        "opportunity_ratio": 0.0
+      }
     },
     {
       "keyword": "メバル 堤防 夜 ジグ単",
@@ -51,6 +133,23 @@
         "field",
         "mebaru"
       ]
+    },
+    {
+      "keyword": "ロッドガイド エポキシ 割れ 補修",
+      "intent": "F",
+      "score": 95.8,
+      "status": "pending",
+      "source": "serp_related",
+      "competition": "medium",
+      "cluster": "review",
+      "fingerprint": [
+        "rod"
+      ],
+      "serp": {
+        "authority_hits": 2,
+        "opportunity_hits": 1,
+        "opportunity_ratio": 0.14
+      }
     },
     {
       "keyword": "ワーム 保管 夏 溶ける",
@@ -73,19 +172,6 @@
       "competition": "medium",
       "cluster": "other",
       "fingerprint": []
-    },
-    {
-      "keyword": "ショアジギング 会社員 時間",
-      "intent": "F",
-      "score": 72.7,
-      "status": "pending",
-      "source": "curated_seed",
-      "competition": "medium",
-      "cluster": "log",
-      "fingerprint": [
-        "ajing",
-        "weekend"
-      ]
     },
     {
       "keyword": "ヤマガブランクス 修理 期間",
@@ -305,6 +391,34 @@
       "trend_fetched_at": "2026-11-15T08:21:28.385673+00:00",
       "published_at": "2026-11-15T08:23:27.161561+00:00",
       "post_url": "https://growfolio-note.com/seabass-futtu-evening-floating-minnow/"
+    },
+    {
+      "keyword": "チニング 秋 チヌ ワーム",
+      "intent": "F",
+      "score": 97.7,
+      "status": "done",
+      "source": "seasonal_seed",
+      "competition": "medium",
+      "cluster": "method",
+      "fingerprint": [
+        "lure"
+      ],
+      "trend_fetched_at": "2026-11-24T08:41:50.916185+00:00",
+      "published_at": "2026-11-24T08:44:04.975147+00:00",
+      "post_url": "https://growfolio-note.com/chinning-futtu-evening-worm-autumn/"
+    },
+    {
+      "keyword": "船 ライフジャケット 義務",
+      "intent": "F",
+      "score": 97.7,
+      "status": "done",
+      "source": "serp_related",
+      "competition": "medium",
+      "cluster": "other",
+      "fingerprint": [],
+      "trend_fetched_at": "2026-11-27T06:59:55.107454+00:00",
+      "published_at": "2026-11-27T07:02:48.208646+00:00",
+      "post_url": "https://growfolio-note.com/boat-lifejacket-obligation-guide/"
     },
     {
       "keyword": "ダイワ リール 注油 箇所",
@@ -573,6 +687,204 @@
       "existing_title": "スピニングリール メンテナンス オイル",
       "reason": "fuzzy=76.92307692307692 jaccard=0.11",
       "noted_at": "2026-11-21T22:37:11.229757+00:00"
+    },
+    {
+      "keyword": "管理釣り場 ルアー エリアトラウト",
+      "intent": "F",
+      "score": 0,
+      "status": "rewrite_candidate",
+      "source": "cannibal_guard",
+      "cluster": "log",
+      "fingerprint": [
+        "field",
+        "lure"
+      ],
+      "existing_slug": "",
+      "existing_title": "ヒラメ サーフ 朝 ミノー",
+      "reason": "shared_entities=['field', 'lure']",
+      "noted_at": "2026-11-28T23:07:59.113436+00:00"
+    },
+    {
+      "keyword": "管理釣り場 ルアー 持参 リスト",
+      "intent": "F",
+      "score": 0,
+      "status": "rewrite_candidate",
+      "source": "cannibal_guard",
+      "cluster": "log",
+      "fingerprint": [
+        "field",
+        "lure"
+      ],
+      "existing_slug": "",
+      "existing_title": "ヒラメ サーフ 朝 ミノー",
+      "reason": "shared_entities=['field', 'lure']",
+      "noted_at": "2026-11-28T23:08:02.836462+00:00"
+    },
+    {
+      "keyword": "ライフジャケット ショア 義務 確認",
+      "intent": "F",
+      "score": 0,
+      "status": "rewrite_candidate",
+      "source": "cannibal_guard",
+      "cluster": "log",
+      "fingerprint": [],
+      "existing_slug": "",
+      "existing_title": "船 ライフジャケット 義務",
+      "reason": "fuzzy=81.81818181818181 jaccard=0.50",
+      "noted_at": "2026-11-28T23:08:06.845115+00:00"
+    },
+    {
+      "keyword": "ダイワ ベイトリール 注油 箇所",
+      "intent": "F",
+      "score": 0,
+      "status": "rewrite_candidate",
+      "source": "cannibal_guard",
+      "cluster": "review",
+      "fingerprint": [
+        "daiwa",
+        "reel"
+      ],
+      "existing_slug": "reel-cleaning-spincast-maintenance",
+      "existing_title": "ダイワ リール グリス オイル 使い分け",
+      "reason": "shared_entities=['daiwa', 'reel']",
+      "noted_at": "2026-11-28T23:08:12.051734+00:00"
+    },
+    {
+      "keyword": "リール メンテナンス 業者 おすすめ",
+      "intent": "F",
+      "score": 0,
+      "status": "rewrite_candidate",
+      "source": "cannibal_guard",
+      "cluster": "prep",
+      "fingerprint": [
+        "reel"
+      ],
+      "existing_slug": "reel-cleaning-spincast-maintenance",
+      "existing_title": "SW リール メンテナンス",
+      "reason": "entity+fuzzy shared=['reel'] fuzzy=86.95652173913044",
+      "noted_at": "2026-11-28T23:08:12.980863+00:00"
+    },
+    {
+      "keyword": "ポイント リール オーバーホール",
+      "intent": "F",
+      "score": 0,
+      "status": "rewrite_candidate",
+      "source": "cannibal_guard",
+      "cluster": "review",
+      "fingerprint": [
+        "reel"
+      ],
+      "existing_slug": "reel-cleaning-spincast-maintenance",
+      "existing_title": "スピニング リール オーバーホール 料金",
+      "reason": "entity+fuzzy shared=['reel'] fuzzy=81.25",
+      "noted_at": "2026-11-28T23:08:13.579445+00:00"
+    },
+    {
+      "keyword": "リール オーバーホール 料金",
+      "intent": "F",
+      "score": 0,
+      "status": "rewrite_candidate",
+      "source": "cannibal_guard",
+      "cluster": "review",
+      "fingerprint": [
+        "reel"
+      ],
+      "existing_slug": "reel-cleaning-spincast-maintenance",
+      "existing_title": "スピニング リール オーバーホール 料金",
+      "reason": "entity+fuzzy shared=['reel'] fuzzy=100.0",
+      "noted_at": "2026-11-28T23:08:14.176934+00:00"
+    },
+    {
+      "keyword": "ダイワ スピニングリール 注油 箇所",
+      "intent": "F",
+      "score": 0,
+      "status": "rewrite_candidate",
+      "source": "cannibal_guard",
+      "cluster": "review",
+      "fingerprint": [
+        "daiwa",
+        "reel"
+      ],
+      "existing_slug": "reel-cleaning-spincast-maintenance",
+      "existing_title": "ダイワ リール グリス オイル 使い分け",
+      "reason": "shared_entities=['daiwa', 'reel']",
+      "noted_at": "2026-11-28T23:08:14.737729+00:00"
+    },
+    {
+      "keyword": "シマノ 電動リール オーバーホール 料金",
+      "intent": "F",
+      "score": 0,
+      "status": "rewrite_candidate",
+      "source": "cannibal_guard",
+      "cluster": "review",
+      "fingerprint": [
+        "reel",
+        "shimano"
+      ],
+      "existing_slug": "reel-cleaning-spincast-maintenance",
+      "existing_title": "スピニング リール オーバーホール 料金",
+      "reason": "entity+fuzzy shared=['reel'] fuzzy=85.71428571428572",
+      "noted_at": "2026-11-28T23:08:15.321904+00:00"
+    },
+    {
+      "keyword": "リール オーバーホール 持ち込み",
+      "intent": "F",
+      "score": 0,
+      "status": "rewrite_candidate",
+      "source": "cannibal_guard",
+      "cluster": "review",
+      "fingerprint": [
+        "reel"
+      ],
+      "existing_slug": "reel-cleaning-spincast-maintenance",
+      "existing_title": "スピニング リール オーバーホール 料金",
+      "reason": "entity+fuzzy shared=['reel'] fuzzy=80.0",
+      "noted_at": "2026-11-28T23:08:15.915863+00:00"
+    },
+    {
+      "keyword": "シマノ リール オーバーホール 自分で",
+      "intent": "F",
+      "score": 0,
+      "status": "rewrite_candidate",
+      "source": "cannibal_guard",
+      "cluster": "review",
+      "fingerprint": [
+        "reel",
+        "shimano"
+      ],
+      "existing_slug": "reel-cleaning-spincast-maintenance",
+      "existing_title": "スピニング リール オーバーホール 料金",
+      "reason": "fuzzy=76.47058823529412 jaccard=0.20",
+      "noted_at": "2026-11-28T23:08:16.524414+00:00"
+    },
+    {
+      "keyword": "漁師 ライフジャケット 義務",
+      "intent": "F",
+      "score": 0,
+      "status": "rewrite_candidate",
+      "source": "cannibal_guard",
+      "cluster": "other",
+      "fingerprint": [],
+      "existing_slug": "",
+      "existing_title": "船 ライフジャケット 義務",
+      "reason": "fuzzy=96.0 jaccard=0.67",
+      "noted_at": "2026-11-28T23:08:36.179742+00:00"
+    },
+    {
+      "keyword": "ショアジギング 会社員 時間",
+      "intent": "F",
+      "score": 0,
+      "status": "rewrite_candidate",
+      "source": "cannibal_guard",
+      "cluster": "log",
+      "fingerprint": [
+        "ajing",
+        "weekend"
+      ],
+      "existing_slug": "",
+      "existing_title": "週末 堤防 アジング 時間",
+      "reason": "shared_entities=['ajing', 'weekend']",
+      "noted_at": "2026-11-28T23:08:38.748930+00:00"
     }
   ]
 }
