@@ -1,6 +1,26 @@
 {
-  "synced_at": "2026-11-27T06:59:49.464219+00:00",
+  "synced_at": "2026-12-01T14:36:50.281132+00:00",
   "posts": [
+    {
+      "id": 614,
+      "slug": "boat-lifejacket-obligation-guide",
+      "title": "船釣りのライフジャケット着用義務——小型船舶で知っておきたい規則と選び方",
+      "url": "https://growfolio-note.com/boat-lifejacket-obligation-guide/",
+      "categories": [
+        "釣具レビュー・比較"
+      ],
+      "tags": [
+        "サーフ",
+        "バッグ"
+      ],
+      "keywords": [
+        "船 ライフジャケット 義務"
+      ],
+      "recap": "2026年11月、小型船舶のライフジャケット着用義務をJCI情報と報道をもとに整理。固型式と膨脹式の違い、桜マーク確認の必要性、乗合船乗船前チェックポイントをまとめた。次回は来春の千葉乗合船釣り（ヒラメまたはシーバス）での実際の使用感をレポートする予定。",
+      "source": "auto",
+      "cluster": "other",
+      "published_at": "2026-11-27T07:02:48.208646+00:00"
+    },
     {
       "id": 608,
       "slug": "chinning-futtu-evening-worm-autumn",
@@ -202,24 +222,24 @@
       "published_at": "2026-10-10T11:42:35.132953+00:00"
     },
     {
-      "id": 614,
-      "slug": "boat-lifejacket-obligation-guide",
-      "title": "船釣りのライフジャケット着用義務——小型船舶で知っておきたい規則と選び方",
-      "url": "https://growfolio-note.com/boat-lifejacket-obligation-guide/",
+      "id": 619,
+      "slug": "pe-line-deterioration-check-replacement-timing",
+      "title": "PEラインの劣化サインと交換タイミング——ブランク明けに確認したい3つのポイント",
+      "url": "https://growfolio-note.com/pe-line-deterioration-check-replacement-timing/",
       "categories": [
         "釣具レビュー・比較"
       ],
       "tags": [
-        "サーフ",
-        "バッグ"
+        "根魚",
+        "ライン"
       ],
       "keywords": [
-        "船 ライフジャケット 義務"
+        "PEライン 劣化 見分け 交換"
       ],
-      "recap": "2026年11月、小型船舶のライフジャケット着用義務をJCI情報と報道をもとに整理。固型式と膨脹式の違い、桜マーク確認の必要性、乗合船乗船前チェックポイントをまとめた。次回は来春の千葉乗合船釣り（ヒラメまたはシーバス）での実際の使用感をレポートする予定。",
+      "recap": "2026年12月初旬14時ごろ、千葉県富津市・富津公園駐車場で釣行前にPE1号2本を確認。毛羽立ち・色落ち・ノット付近のダメージの3点を見分けポイントとして整理。先端2mカットで対応。次回は交換後の新しいPEラインを堤防でのシーバス釣行に持ち込む。",
       "source": "auto",
-      "cluster": "other",
-      "published_at": "2026-11-27T07:02:48.208646+00:00"
+      "cluster": "review",
+      "published_at": "2026-12-01T14:39:56.839652+00:00"
     }
   ]
 }
