@@ -1,6 +1,26 @@
 {
-  "synced_at": "2026-12-01T14:36:50.281132+00:00",
+  "synced_at": "2026-12-02T14:58:07.089563+00:00",
   "posts": [
+    {
+      "id": 619,
+      "slug": "pe-line-deterioration-check-replacement-timing",
+      "title": "PEラインの劣化サインと交換タイミング——ブランク明けに確認したい3つのポイント",
+      "url": "https://growfolio-note.com/pe-line-deterioration-check-replacement-timing/",
+      "categories": [
+        "釣具レビュー・比較"
+      ],
+      "tags": [
+        "ライン",
+        "根魚"
+      ],
+      "keywords": [
+        "PEライン 劣化 見分け 交換"
+      ],
+      "recap": "2026年12月初旬14時ごろ、千葉県富津市・富津公園駐車場で釣行前にPE1号2本を確認。毛羽立ち・色落ち・ノット付近のダメージの3点を見分けポイントとして整理。先端2mカットで対応。次回は交換後の新しいPEラインを堤防でのシーバス釣行に持ち込む。",
+      "source": "auto",
+      "cluster": "review",
+      "published_at": "2026-12-01T14:39:56.839652+00:00"
+    },
     {
       "id": 614,
       "slug": "boat-lifejacket-obligation-guide",
@@ -220,26 +240,6 @@
       "source": "local",
       "cluster": "rockfish-start",
       "published_at": "2026-10-10T11:42:35.132953+00:00"
-    },
-    {
-      "id": 619,
-      "slug": "pe-line-deterioration-check-replacement-timing",
-      "title": "PEラインの劣化サインと交換タイミング——ブランク明けに確認したい3つのポイント",
-      "url": "https://growfolio-note.com/pe-line-deterioration-check-replacement-timing/",
-      "categories": [
-        "釣具レビュー・比較"
-      ],
-      "tags": [
-        "根魚",
-        "ライン"
-      ],
-      "keywords": [
-        "PEライン 劣化 見分け 交換"
-      ],
-      "recap": "2026年12月初旬14時ごろ、千葉県富津市・富津公園駐車場で釣行前にPE1号2本を確認。毛羽立ち・色落ち・ノット付近のダメージの3点を見分けポイントとして整理。先端2mカットで対応。次回は交換後の新しいPEラインを堤防でのシーバス釣行に持ち込む。",
-      "source": "auto",
-      "cluster": "review",
-      "published_at": "2026-12-01T14:39:56.839652+00:00"
     }
   ]
 }
