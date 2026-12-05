@@ -1,26 +1,6 @@
 {
-  "updated_at": "2026-11-29T23:48:59.732377+00:00",
+  "updated_at": "2026-12-05T23:39:00.180444+00:00",
   "keywords": [
-    {
-      "keyword": "PEライン 劣化 見分け 交換",
-      "intent": "F",
-      "score": 128.8,
-      "status": "done",
-      "source": "curated_seed",
-      "competition": "low",
-      "cluster": "review",
-      "fingerprint": [
-        "line"
-      ],
-      "serp": {
-        "authority_hits": 0,
-        "opportunity_hits": 4,
-        "opportunity_ratio": 0.5
-      },
-      "trend_fetched_at": "2026-12-01T14:37:01.676894+00:00",
-      "published_at": "2026-12-01T14:39:56.839652+00:00",
-      "post_url": "https://growfolio-note.com/pe-line-deterioration-check-replacement-timing/"
-    },
     {
       "keyword": "エギング 仕掛け 初心者",
       "intent": "C",
@@ -125,6 +105,55 @@
       }
     },
     {
+      "keyword": "RUN＆GUN SALT カゴシマケン・コシキジマ ロックショアゲーム",
+      "intent": "F",
+      "score": 108.8,
+      "status": "pending",
+      "source": "trend_expand",
+      "competition": "medium",
+      "cluster": "log",
+      "fingerprint": [],
+      "serp": {
+        "authority_hits": 0,
+        "opportunity_hits": 0,
+        "opportunity_ratio": 0.0
+      }
+    },
+    {
+      "keyword": "もうすぐ夏休み！ 管理釣り場を楽しもう ～三重県 いなべ市～",
+      "intent": "F",
+      "score": 108.5,
+      "status": "pending",
+      "source": "trend_expand",
+      "competition": "medium",
+      "cluster": "log",
+      "fingerprint": [
+        "field"
+      ],
+      "serp": {
+        "authority_hits": 0,
+        "opportunity_hits": 0,
+        "opportunity_ratio": 0.0
+      }
+    },
+    {
+      "keyword": "長野 県 ルアー フィッシング",
+      "intent": "F",
+      "score": 97.8,
+      "status": "pending",
+      "source": "serp_related",
+      "competition": "medium",
+      "cluster": "other",
+      "fingerprint": [
+        "lure"
+      ],
+      "serp": {
+        "authority_hits": 0,
+        "opportunity_hits": 0,
+        "opportunity_ratio": 0.0
+      }
+    },
+    {
       "keyword": "メバル 堤防 夜 ジグ単",
       "intent": "F",
       "score": 97.6,
@@ -165,6 +194,21 @@
       "fingerprint": [
         "lure"
       ]
+    },
+    {
+      "keyword": "小さな村で大きな大会 人口352人の平谷に世界15カ国250人 釣り世界選手権を国内初開催【長野県平谷村】",
+      "intent": "F",
+      "score": 78.0,
+      "status": "pending",
+      "source": "trend_expand",
+      "competition": "medium",
+      "cluster": "other",
+      "fingerprint": [],
+      "serp": {
+        "authority_hits": 2,
+        "opportunity_hits": 0,
+        "opportunity_ratio": 0.0
+      }
     },
     {
       "keyword": "ヤマガブランクス 修理 保証書 なし",
@@ -217,6 +261,26 @@
       "fingerprint": [
         "lure"
       ]
+    },
+    {
+      "keyword": "PEライン 劣化 見分け 交換",
+      "intent": "F",
+      "score": 128.8,
+      "status": "done",
+      "source": "curated_seed",
+      "competition": "low",
+      "cluster": "review",
+      "fingerprint": [
+        "line"
+      ],
+      "serp": {
+        "authority_hits": 0,
+        "opportunity_hits": 4,
+        "opportunity_ratio": 0.5
+      },
+      "trend_fetched_at": "2026-12-01T14:37:01.676894+00:00",
+      "published_at": "2026-12-01T14:39:56.839652+00:00",
+      "post_url": "https://growfolio-note.com/pe-line-deterioration-check-replacement-timing/"
     },
     {
       "keyword": "スピニング リール 分解 清掃",
@@ -888,6 +952,38 @@
       "existing_title": "週末 堤防 アジング 時間",
       "reason": "shared_entities=['ajing', 'weekend']",
       "noted_at": "2026-11-28T23:08:38.748930+00:00"
+    },
+    {
+      "keyword": "ヒラメ サーフ 冬 ミノー",
+      "intent": "F",
+      "score": 0,
+      "status": "rewrite_candidate",
+      "source": "cannibal_guard",
+      "cluster": "review",
+      "fingerprint": [
+        "field",
+        "lure"
+      ],
+      "existing_slug": "",
+      "existing_title": "ヒラメ サーフ 朝 シンキング",
+      "reason": "entity+fuzzy shared=['field'] fuzzy=78.26086956521739",
+      "noted_at": "2026-12-05T23:38:22.806531+00:00"
+    },
+    {
+      "keyword": "シーバス 湾 低水温 朝",
+      "intent": "F",
+      "score": 0,
+      "status": "rewrite_candidate",
+      "source": "cannibal_guard",
+      "cluster": "method",
+      "fingerprint": [
+        "bass",
+        "seabass"
+      ],
+      "existing_slug": "seabass-futtu-evening-floating-minnow",
+      "existing_title": "富津岬の夕まずめにシーバス——晩秋ショアでフローティングミノーを試してきた",
+      "reason": "shared_entities=['bass', 'seabass']",
+      "noted_at": "2026-12-05T23:38:23.273278+00:00"
     }
   ]
 }
