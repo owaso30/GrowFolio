@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T23:48:57.582073+00:00",
+  "updated_at": "2026-12-06T23:59:49.798404+00:00",
   "points": [
     {
       "fetched_at": "2026-07-12T06:49:21.758113+00:00",
@@ -65,6 +65,19 @@
       "ga4_pageviews": 56,
       "monthly_pv_estimate": 60,
       "article_count": 11
+    },
+    {
+      "fetched_at": "2026-12-06T23:59:49.798404+00:00",
+      "period_end": "2026-12-05",
+      "gsc_clicks": 4,
+      "gsc_impressions": 58,
+      "gsc_ctr": 0.068966,
+      "gsc_position": 23.33,
+      "ga4_sessions": 89,
+      "ga4_users": 87,
+      "ga4_pageviews": 89,
+      "monthly_pv_estimate": 95,
+      "article_count": 12
     }
   ]
 }
