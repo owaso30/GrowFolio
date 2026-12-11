@@ -22,7 +22,7 @@
       "keyword": "しまい込んだ リール 点検 ポイント",
       "intent": "F",
       "score": 119.9,
-      "status": "pending",
+      "status": "done",
       "source": "curated_seed",
       "competition": "medium",
       "cluster": "prep",
@@ -33,7 +33,10 @@
         "authority_hits": 0,
         "opportunity_hits": 1,
         "opportunity_ratio": 0.11
-      }
+      },
+      "trend_fetched_at": "2026-12-11T13:54:54.396565+00:00",
+      "published_at": "2026-12-11T13:58:04.940655+00:00",
+      "post_url": "https://growfolio-note.com/reel-inspection-before-season-stored-spinning/"
     },
     {
       "keyword": "エギング シャクリ いらない",
