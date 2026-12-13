@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:59:51.612999+00:00",
+  "updated_at": "2026-12-13T07:13:34.292578+00:00",
   "keywords": [
     {
       "keyword": "エギング 仕掛け 初心者",
@@ -17,26 +17,6 @@
         "opportunity_hits": 0,
         "opportunity_ratio": 0.0
       }
-    },
-    {
-      "keyword": "しまい込んだ リール 点検 ポイント",
-      "intent": "F",
-      "score": 119.9,
-      "status": "done",
-      "source": "curated_seed",
-      "competition": "medium",
-      "cluster": "prep",
-      "fingerprint": [
-        "reel"
-      ],
-      "serp": {
-        "authority_hits": 0,
-        "opportunity_hits": 1,
-        "opportunity_ratio": 0.11
-      },
-      "trend_fetched_at": "2026-12-11T13:54:54.396565+00:00",
-      "published_at": "2026-12-11T13:58:04.940655+00:00",
-      "post_url": "https://growfolio-note.com/reel-inspection-before-season-stored-spinning/"
     },
     {
       "keyword": "エギング シャクリ いらない",
@@ -284,6 +264,26 @@
       "trend_fetched_at": "2026-12-01T14:37:01.676894+00:00",
       "published_at": "2026-12-01T14:39:56.839652+00:00",
       "post_url": "https://growfolio-note.com/pe-line-deterioration-check-replacement-timing/"
+    },
+    {
+      "keyword": "しまい込んだ リール 点検 ポイント",
+      "intent": "F",
+      "score": 119.9,
+      "status": "done",
+      "source": "curated_seed",
+      "competition": "medium",
+      "cluster": "prep",
+      "fingerprint": [
+        "reel"
+      ],
+      "serp": {
+        "authority_hits": 0,
+        "opportunity_hits": 1,
+        "opportunity_ratio": 0.11
+      },
+      "trend_fetched_at": "2026-12-11T13:54:54.396565+00:00",
+      "published_at": "2026-12-11T13:58:04.940655+00:00",
+      "post_url": "https://growfolio-note.com/reel-inspection-before-season-stored-spinning/"
     },
     {
       "keyword": "スピニング リール 分解 清掃",
