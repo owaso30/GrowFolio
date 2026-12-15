@@ -1,6 +1,26 @@
 {
-  "synced_at": "2026-12-11T13:54:39.147951+00:00",
+  "synced_at": "2026-12-15T18:35:53.951610+00:00",
   "posts": [
+    {
+      "id": 625,
+      "slug": "reel-inspection-before-season-stored-spinning",
+      "title": "しまい込んだスピニングリールの点検ポイント——木更津の釣り再開前にやったこと",
+      "url": "https://growfolio-note.com/reel-inspection-before-season-stored-spinning/",
+      "categories": [
+        "釣具レビュー・比較"
+      ],
+      "tags": [
+        "リール",
+        "根魚"
+      ],
+      "keywords": [
+        "しまい込んだ リール 点検 ポイント"
+      ],
+      "recap": "2026年12月、自宅にてサブ機のスピニングリールを点検。ラインローラー・スプールシャフト清掃・グリスオイル塗り直しを実施。ゴリ感残存。ナイロンライン交換要。次回は木更津沖堤防で点検後の実釣感覚を確かめる。",
+      "source": "auto",
+      "cluster": "prep",
+      "published_at": "2026-12-11T13:58:04.940655+00:00"
+    },
     {
       "id": 619,
       "slug": "pe-line-deterioration-check-replacement-timing",
@@ -242,24 +262,24 @@
       "published_at": "2026-10-10T11:42:35.132953+00:00"
     },
     {
-      "id": 625,
-      "slug": "reel-inspection-before-season-stored-spinning",
-      "title": "しまい込んだスピニングリールの点検ポイント——木更津の釣り再開前にやったこと",
-      "url": "https://growfolio-note.com/reel-inspection-before-season-stored-spinning/",
+      "id": 631,
+      "slug": "eging-futtu-morning-aorika-setup-beginner",
+      "title": "富津岬の朝エギング入門——アオリイカを狙う仕掛けと動かし方を試してきた",
+      "url": "https://growfolio-note.com/eging-futtu-morning-aorika-setup-beginner/",
       "categories": [
         "釣具レビュー・比較"
       ],
       "tags": [
-        "根魚",
-        "リール"
+        "シーバス",
+        "ルアー"
       ],
       "keywords": [
-        "しまい込んだ リール 点検 ポイント"
+        "エギング 仕掛け 初心者"
       ],
-      "recap": "2026年12月、自宅にてサブ機のスピニングリールを点検。ラインローラー・スプールシャフト清掃・グリスオイル塗り直しを実施。ゴリ感残存。ナイロンライン交換要。次回は木更津沖堤防で点検後の実釣感覚を確かめる。",
+      "recap": "2026年12月初旬朝6時半、千葉県富津岬先端付近、アオリイカ狙い、PE0.6号＋フロロ2号リーダー＋スナップ＋ヤマシタ エギ王K 2.5号。1杯バラシ・触れ2回・乗らず。次回は潮位表を確認して入り、フォール中のラインテンションを一定に保つ練習をする。",
       "source": "auto",
-      "cluster": "prep",
-      "published_at": "2026-12-11T13:58:04.940655+00:00"
+      "cluster": "method",
+      "published_at": "2026-12-15T18:38:00.418742+00:00"
     }
   ]
 }
