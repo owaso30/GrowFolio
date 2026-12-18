@@ -1,6 +1,26 @@
 {
-  "synced_at": "2026-12-15T18:35:53.951610+00:00",
+  "synced_at": "2026-12-18T04:10:53.461195+00:00",
   "posts": [
+    {
+      "id": 631,
+      "slug": "eging-futtu-morning-aorika-setup-beginner",
+      "title": "富津岬の朝エギング入門——アオリイカを狙う仕掛けと動かし方を試してきた",
+      "url": "https://growfolio-note.com/eging-futtu-morning-aorika-setup-beginner/",
+      "categories": [
+        "釣具レビュー・比較"
+      ],
+      "tags": [
+        "シーバス",
+        "ルアー"
+      ],
+      "keywords": [
+        "エギング 仕掛け 初心者"
+      ],
+      "recap": "2026年12月初旬朝6時半、千葉県富津岬先端付近、アオリイカ狙い、PE0.6号＋フロロ2号リーダー＋スナップ＋ヤマシタ エギ王K 2.5号。1杯バラシ・触れ2回・乗らず。次回は潮位表を確認して入り、フォール中のラインテンションを一定に保つ練習をする。",
+      "source": "auto",
+      "cluster": "method",
+      "published_at": "2026-12-15T18:38:00.418742+00:00"
+    },
     {
       "id": 625,
       "slug": "reel-inspection-before-season-stored-spinning",
@@ -262,24 +282,24 @@
       "published_at": "2026-10-10T11:42:35.132953+00:00"
     },
     {
-      "id": 631,
-      "slug": "eging-futtu-morning-aorika-setup-beginner",
-      "title": "富津岬の朝エギング入門——アオリイカを狙う仕掛けと動かし方を試してきた",
-      "url": "https://growfolio-note.com/eging-futtu-morning-aorika-setup-beginner/",
+      "id": 637,
+      "slug": "rockfish-futtu-rockshore-tackle-winter",
+      "title": "甑島ロックショアゲームのタックルをサーフで試す——富津岬で冬の根魚と向き合ってみた",
+      "url": "https://growfolio-note.com/rockfish-futtu-rockshore-tackle-winter/",
       "categories": [
         "釣具レビュー・比較"
       ],
       "tags": [
-        "シーバス",
-        "ルアー"
+        "根魚",
+        "ロッド"
       ],
       "keywords": [
-        "エギング 仕掛け 初心者"
+        "RUN＆GUN SALT カゴシマケン・コシキジマ ロックショアゲーム"
       ],
-      "recap": "2026年12月初旬朝6時半、千葉県富津岬先端付近、アオリイカ狙い、PE0.6号＋フロロ2号リーダー＋スナップ＋ヤマシタ エギ王K 2.5号。1杯バラシ・触れ2回・乗らず。次回は潮位表を確認して入り、フォール中のラインテンションを一定に保つ練習をする。",
+      "recap": "2026年12月中旬、千葉県富津岬のテトラ際、朝5時45分〜7時半。根魚（カサゴ）狙い。シマノ ネッサBB S100M++バグアンツ2インチ（ジグヘッド7g）、PE1.5号+フロロ20lb。カサゴ20センチ強1匹キャッチ・バラシ1。フグ2匹。次回は同じ場所でジグヘッド5gと7gを比べて根掛かり回数と釣果の違いを確かめる。",
       "source": "auto",
-      "cluster": "method",
-      "published_at": "2026-12-15T18:38:00.418742+00:00"
+      "cluster": "log",
+      "published_at": "2026-12-18T04:13:20.743181+00:00"
     }
   ]
 }
