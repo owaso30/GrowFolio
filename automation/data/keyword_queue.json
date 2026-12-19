@@ -1,47 +1,6 @@
 {
-  "updated_at": "2026-12-14T07:29:26.923833+00:00",
+  "updated_at": "2026-12-19T20:44:11.049349+00:00",
   "keywords": [
-    {
-      "keyword": "エギング 仕掛け 初心者",
-      "intent": "C",
-      "score": 125.6,
-      "status": "done",
-      "source": "serp_related",
-      "competition": "medium",
-      "cluster": "method",
-      "fingerprint": [
-        "eging"
-      ],
-      "serp": {
-        "authority_hits": 0,
-        "opportunity_hits": 0,
-        "opportunity_ratio": 0.0
-      },
-      "trend_fetched_at": "2026-12-15T18:36:04.757995+00:00",
-      "published_at": "2026-12-15T18:38:00.418742+00:00",
-      "post_url": "https://growfolio-note.com/eging-futtu-morning-aorika-setup-beginner/"
-    },
-    {
-      "keyword": "エギング シャクリ いらない",
-      "intent": "F",
-      "score": 117.7,
-      "status": "rewrite_candidate",
-      "source": "serp_related",
-      "competition": "low",
-      "cluster": "method",
-      "fingerprint": [
-        "eging"
-      ],
-      "serp": {
-        "authority_hits": 1,
-        "opportunity_hits": 2,
-        "opportunity_ratio": 0.25
-      },
-      "existing_slug": "",
-      "existing_title": "エギング 仕掛け 初心者",
-      "reason": "entity+fuzzy shared=['eging'] fuzzy=58.82352941176471",
-      "noted_at": "2026-12-18T04:10:59.861372+00:00"
-    },
     {
       "keyword": "ブランク バス釣り 再開 ロッド",
       "intent": "F",
@@ -61,27 +20,6 @@
       }
     },
     {
-      "keyword": "エギング 初めて 再開 エギ 数",
-      "intent": "F",
-      "score": 116.8,
-      "status": "rewrite_candidate",
-      "source": "curated_seed",
-      "competition": "medium",
-      "cluster": "method",
-      "fingerprint": [
-        "eging"
-      ],
-      "serp": {
-        "authority_hits": 1,
-        "opportunity_hits": 1,
-        "opportunity_ratio": 0.12
-      },
-      "existing_slug": "",
-      "existing_title": "エギング 仕掛け 初心者",
-      "reason": "entity+fuzzy shared=['eging'] fuzzy=66.66666666666667",
-      "noted_at": "2026-12-18T04:11:01.444623+00:00"
-    },
-    {
       "keyword": "ルアー タックル ブランク 再開",
       "intent": "F",
       "score": 112.8,
@@ -97,24 +35,6 @@
         "opportunity_hits": 0,
         "opportunity_ratio": 0.0
       }
-    },
-    {
-      "keyword": "RUN＆GUN SALT カゴシマケン・コシキジマ ロックショアゲーム",
-      "intent": "F",
-      "score": 108.8,
-      "status": "done",
-      "source": "trend_expand",
-      "competition": "medium",
-      "cluster": "log",
-      "fingerprint": [],
-      "serp": {
-        "authority_hits": 0,
-        "opportunity_hits": 0,
-        "opportunity_ratio": 0.0
-      },
-      "trend_fetched_at": "2026-12-18T04:11:05.708511+00:00",
-      "published_at": "2026-12-18T04:13:20.743181+00:00",
-      "post_url": "https://growfolio-note.com/rockfish-futtu-rockshore-tackle-winter/"
     },
     {
       "keyword": "もうすぐ夏休み！ 管理釣り場を楽しもう ～三重県 いなべ市～",
@@ -280,6 +200,26 @@
       "post_url": "https://growfolio-note.com/pe-line-deterioration-check-replacement-timing/"
     },
     {
+      "keyword": "エギング 仕掛け 初心者",
+      "intent": "C",
+      "score": 125.6,
+      "status": "done",
+      "source": "serp_related",
+      "competition": "medium",
+      "cluster": "method",
+      "fingerprint": [
+        "eging"
+      ],
+      "serp": {
+        "authority_hits": 0,
+        "opportunity_hits": 0,
+        "opportunity_ratio": 0.0
+      },
+      "trend_fetched_at": "2026-12-15T18:36:04.757995+00:00",
+      "published_at": "2026-12-15T18:38:00.418742+00:00",
+      "post_url": "https://growfolio-note.com/eging-futtu-morning-aorika-setup-beginner/"
+    },
+    {
       "keyword": "しまい込んだ リール 点検 ポイント",
       "intent": "F",
       "score": 119.9,
@@ -298,6 +238,66 @@
       "trend_fetched_at": "2026-12-11T13:54:54.396565+00:00",
       "published_at": "2026-12-11T13:58:04.940655+00:00",
       "post_url": "https://growfolio-note.com/reel-inspection-before-season-stored-spinning/"
+    },
+    {
+      "keyword": "エギング シャクリ いらない",
+      "intent": "F",
+      "score": 117.7,
+      "status": "rewrite_candidate",
+      "source": "serp_related",
+      "competition": "low",
+      "cluster": "method",
+      "fingerprint": [
+        "eging"
+      ],
+      "serp": {
+        "authority_hits": 1,
+        "opportunity_hits": 2,
+        "opportunity_ratio": 0.25
+      },
+      "existing_slug": "",
+      "existing_title": "エギング 仕掛け 初心者",
+      "reason": "entity+fuzzy shared=['eging'] fuzzy=58.82352941176471",
+      "noted_at": "2026-12-18T04:10:59.861372+00:00"
+    },
+    {
+      "keyword": "エギング 初めて 再開 エギ 数",
+      "intent": "F",
+      "score": 116.8,
+      "status": "rewrite_candidate",
+      "source": "curated_seed",
+      "competition": "medium",
+      "cluster": "method",
+      "fingerprint": [
+        "eging"
+      ],
+      "serp": {
+        "authority_hits": 1,
+        "opportunity_hits": 1,
+        "opportunity_ratio": 0.12
+      },
+      "existing_slug": "",
+      "existing_title": "エギング 仕掛け 初心者",
+      "reason": "entity+fuzzy shared=['eging'] fuzzy=66.66666666666667",
+      "noted_at": "2026-12-18T04:11:01.444623+00:00"
+    },
+    {
+      "keyword": "RUN＆GUN SALT カゴシマケン・コシキジマ ロックショアゲーム",
+      "intent": "F",
+      "score": 108.8,
+      "status": "done",
+      "source": "trend_expand",
+      "competition": "medium",
+      "cluster": "log",
+      "fingerprint": [],
+      "serp": {
+        "authority_hits": 0,
+        "opportunity_hits": 0,
+        "opportunity_ratio": 0.0
+      },
+      "trend_fetched_at": "2026-12-18T04:11:05.708511+00:00",
+      "published_at": "2026-12-18T04:13:20.743181+00:00",
+      "post_url": "https://growfolio-note.com/rockfish-futtu-rockshore-tackle-winter/"
     },
     {
       "keyword": "スピニング リール 分解 清掃",
