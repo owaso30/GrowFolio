@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-14T07:29:25.344462+00:00",
+  "fetched_at": "2026-12-20T21:15:28.310550+00:00",
   "period": {
-    "start": "2026-11-16",
-    "end": "2026-12-13",
+    "start": "2026-11-22",
+    "end": "2026-12-19",
     "days": 28
   },
   "gsc": {
@@ -11,9 +11,23 @@
       "clicks": 6,
       "impressions": 69,
       "ctr": 0.086957,
-      "position": 18.67
+      "position": 14.2
     },
     "top_queries": [
+      {
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0.0,
+        "position": 19.0,
+        "query": "スピニングリール メンテナンス"
+      },
+      {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0.0,
+        "position": 29.5,
+        "query": "ソアレbb 76uls"
+      },
       {
         "clicks": 0,
         "impressions": 1,
@@ -25,51 +39,51 @@
     "top_pages": [
       {
         "clicks": 2,
-        "impressions": 10,
-        "ctr": 0.2,
-        "position": 6.6,
-        "page": "https://growfolio-note.com/bitradex-invite-code/"
-      },
-      {
-        "clicks": 2,
-        "impressions": 7,
-        "ctr": 0.285714,
-        "position": 5.57,
+        "impressions": 9,
+        "ctr": 0.222222,
+        "position": 6.22,
         "page": "https://growfolio-note.com/rockfish-bugants-note/"
       },
       {
         "clicks": 1,
-        "impressions": 3,
-        "ctr": 0.333333,
-        "position": 6.0,
+        "impressions": 4,
+        "ctr": 0.25,
+        "position": 4.75,
         "page": "https://growfolio-note.com/ajing-futtu-jighead-08g-sensitivity/"
       },
       {
         "clicks": 1,
-        "impressions": 12,
-        "ctr": 0.083333,
-        "position": 7.58,
+        "impressions": 6,
+        "ctr": 0.166667,
+        "position": 13.33,
+        "page": "https://growfolio-note.com/ajing-futtu-jighead-light-tackle/"
+      },
+      {
+        "clicks": 1,
+        "impressions": 5,
+        "ctr": 0.2,
+        "position": 6.2,
+        "page": "https://growfolio-note.com/bitradex-invite-code/"
+      },
+      {
+        "clicks": 1,
+        "impressions": 13,
+        "ctr": 0.076923,
+        "position": 7.62,
         "page": "https://growfolio-note.com/rockfish-futtu-tetra-evening-2inch-worm/"
       },
       {
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 6,
         "ctr": 0.0,
-        "position": 16.75,
-        "page": "https://growfolio-note.com/ajing-futtu-jighead-light-tackle/"
-      },
-      {
-        "clicks": 0,
-        "impressions": 5,
-        "ctr": 0.0,
-        "position": 9.2,
+        "position": 16.33,
         "page": "https://growfolio-note.com/ajing-futtu-soare-bb-light-game-rod/"
       },
       {
         "clicks": 0,
-        "impressions": 2,
+        "impressions": 1,
         "ctr": 0.0,
-        "position": 5.0,
+        "position": 8.0,
         "page": "https://growfolio-note.com/bitradex-progress-8300/"
       },
       {
@@ -81,9 +95,9 @@
       },
       {
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 3,
         "ctr": 0.0,
-        "position": 2.67,
+        "position": 3.33,
         "page": "https://growfolio-note.com/category/bitradex/referral/"
       },
       {
@@ -102,10 +116,17 @@
       },
       {
         "clicks": 0,
-        "impressions": 3,
+        "impressions": 1,
         "ctr": 0.0,
-        "position": 204.0,
+        "position": 203.0,
         "page": "https://growfolio-note.com/disclaimer/"
+      },
+      {
+        "clicks": 0,
+        "impressions": 2,
+        "ctr": 0.0,
+        "position": 8.0,
+        "page": "https://growfolio-note.com/eging-futtu-morning-aorika-setup-beginner/"
       },
       {
         "clicks": 0,
@@ -123,9 +144,16 @@
       },
       {
         "clicks": 0,
-        "impressions": 4,
+        "impressions": 2,
         "ctr": 0.0,
-        "position": 13.75,
+        "position": 10.5,
+        "page": "https://growfolio-note.com/reel-inspection-before-season-stored-spinning/"
+      },
+      {
+        "clicks": 0,
+        "impressions": 5,
+        "ctr": 0.0,
+        "position": 14.8,
         "page": "https://growfolio-note.com/surf-katakai-wedge/"
       },
       {
@@ -141,38 +169,32 @@
   "ga4": {
     "property_id": "properties/541603080",
     "totals": {
-      "sessions": 121,
-      "totalUsers": 119,
-      "screenPageViews": 120,
-      "bounceRate": 0.9339,
-      "averageSessionDuration": 10.1531
+      "sessions": 137,
+      "totalUsers": 136,
+      "screenPageViews": 136,
+      "bounceRate": 0.9489,
+      "averageSessionDuration": 9.1094
     },
     "channels": [
       {
         "sessionDefaultChannelGroup": "Direct",
-        "sessions": 109,
-        "totalUsers": 109,
-        "screenPageViews": 109
+        "sessions": 127,
+        "totalUsers": 127,
+        "screenPageViews": 127
       },
       {
         "sessionDefaultChannelGroup": "Organic Search",
         "sessions": 10,
         "totalUsers": 9,
         "screenPageViews": 9
-      },
-      {
-        "sessionDefaultChannelGroup": "Referral",
-        "sessions": 2,
-        "totalUsers": 1,
-        "screenPageViews": 2
       }
     ],
     "landings": [
       {
         "landingPagePlusQueryString": "/",
-        "sessions": 90,
-        "totalUsers": 90,
-        "screenPageViews": 90,
+        "sessions": 109,
+        "totalUsers": 109,
+        "screenPageViews": 109,
         "bounceRate": 1
       },
       {
@@ -183,14 +205,14 @@
         "bounceRate": 0.5
       },
       {
-        "landingPagePlusQueryString": "/2026/11/",
+        "landingPagePlusQueryString": "/ajing-futtu-jighead-08g-sensitivity/",
         "sessions": 2,
         "totalUsers": 2,
         "screenPageViews": 2,
-        "bounceRate": 1
+        "bounceRate": 0.5
       },
       {
-        "landingPagePlusQueryString": "/ajing-futtu-jighead-08g-sensitivity/",
+        "landingPagePlusQueryString": "/ajing-futtu-jighead-light-tackle/",
         "sessions": 2,
         "totalUsers": 2,
         "screenPageViews": 2,
@@ -200,20 +222,6 @@
         "landingPagePlusQueryString": "/ajing-futtu-soare-bb-light-game-rod/",
         "sessions": 2,
         "totalUsers": 2,
-        "screenPageViews": 2,
-        "bounceRate": 0.5
-      },
-      {
-        "landingPagePlusQueryString": "/bitradex-invite-code/",
-        "sessions": 2,
-        "totalUsers": 2,
-        "screenPageViews": 2,
-        "bounceRate": 1
-      },
-      {
-        "landingPagePlusQueryString": "/ladder-x-audcad-stable/",
-        "sessions": 2,
-        "totalUsers": 1,
         "screenPageViews": 2,
         "bounceRate": 0.5
       },
@@ -246,11 +254,18 @@
         "bounceRate": 1
       },
       {
-        "landingPagePlusQueryString": "/ajing-futtu-jighead-light-tackle/",
+        "landingPagePlusQueryString": "/2026/11/",
         "sessions": 1,
         "totalUsers": 1,
         "screenPageViews": 1,
-        "bounceRate": 0
+        "bounceRate": 1
+      },
+      {
+        "landingPagePlusQueryString": "/bitradex-invite-code/",
+        "sessions": 1,
+        "totalUsers": 1,
+        "screenPageViews": 1,
+        "bounceRate": 1
       },
       {
         "landingPagePlusQueryString": "/boat-lifejacket-obligation-guide/",
@@ -317,24 +332,6 @@
       }
     ],
     "daily": [
-      {
-        "date": "20261118",
-        "sessions": 2,
-        "screenPageViews": 2,
-        "totalUsers": 2
-      },
-      {
-        "date": "20261119",
-        "sessions": 1,
-        "screenPageViews": 1,
-        "totalUsers": 1
-      },
-      {
-        "date": "20261121",
-        "sessions": 4,
-        "screenPageViews": 4,
-        "totalUsers": 3
-      },
       {
         "date": "20261122",
         "sessions": 6,
@@ -466,12 +463,48 @@
         "sessions": 4,
         "screenPageViews": 4,
         "totalUsers": 4
+      },
+      {
+        "date": "20261214",
+        "sessions": 1,
+        "screenPageViews": 1,
+        "totalUsers": 1
+      },
+      {
+        "date": "20261215",
+        "sessions": 5,
+        "screenPageViews": 5,
+        "totalUsers": 5
+      },
+      {
+        "date": "20261216",
+        "sessions": 3,
+        "screenPageViews": 3,
+        "totalUsers": 3
+      },
+      {
+        "date": "20261217",
+        "sessions": 3,
+        "screenPageViews": 3,
+        "totalUsers": 3
+      },
+      {
+        "date": "20261218",
+        "sessions": 7,
+        "screenPageViews": 7,
+        "totalUsers": 7
+      },
+      {
+        "date": "20261219",
+        "sessions": 4,
+        "screenPageViews": 4,
+        "totalUsers": 4
       }
     ]
   },
   "kpi": {
-    "article_count": 13,
-    "monthly_pv_estimate": 129,
+    "article_count": 15,
+    "monthly_pv_estimate": 146,
     "target_3m": [
       1000,
       3000
