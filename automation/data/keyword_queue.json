@@ -57,7 +57,7 @@
       "keyword": "長野 県 ルアー フィッシング",
       "intent": "F",
       "score": 97.8,
-      "status": "pending",
+      "status": "done",
       "source": "serp_related",
       "competition": "medium",
       "cluster": "other",
@@ -68,7 +68,10 @@
         "authority_hits": 0,
         "opportunity_hits": 0,
         "opportunity_ratio": 0.0
-      }
+      },
+      "trend_fetched_at": "2026-12-22T05:45:24.677931+00:00",
+      "published_at": "2026-12-22T05:48:25.462485+00:00",
+      "post_url": "https://growfolio-note.com/trout-area-hirayako-lure-beginner/"
     },
     {
       "keyword": "メバル 堤防 夜 ジグ単",

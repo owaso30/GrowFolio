@@ -1,6 +1,26 @@
 {
-  "synced_at": "2026-12-18T04:10:53.461195+00:00",
+  "synced_at": "2026-12-22T05:45:15.141770+00:00",
   "posts": [
+    {
+      "id": 637,
+      "slug": "rockfish-futtu-rockshore-tackle-winter",
+      "title": "甑島ロックショアゲームのタックルをサーフで試す——富津岬で冬の根魚と向き合ってみた",
+      "url": "https://growfolio-note.com/rockfish-futtu-rockshore-tackle-winter/",
+      "categories": [
+        "釣具レビュー・比較"
+      ],
+      "tags": [
+        "ロッド",
+        "根魚"
+      ],
+      "keywords": [
+        "RUN＆GUN SALT カゴシマケン・コシキジマ ロックショアゲーム"
+      ],
+      "recap": "2026年12月中旬、千葉県富津岬のテトラ際、朝5時45分〜7時半。根魚（カサゴ）狙い。シマノ ネッサBB S100M++バグアンツ2インチ（ジグヘッド7g）、PE1.5号+フロロ20lb。カサゴ20センチ強1匹キャッチ・バラシ1。フグ2匹。次回は同じ場所でジグヘッド5gと7gを比べて根掛かり回数と釣果の違いを確かめる。",
+      "source": "auto",
+      "cluster": "log",
+      "published_at": "2026-12-18T04:13:20.743181+00:00"
+    },
     {
       "id": 631,
       "slug": "eging-futtu-morning-aorika-setup-beginner",
@@ -282,24 +302,24 @@
       "published_at": "2026-10-10T11:42:35.132953+00:00"
     },
     {
-      "id": 637,
-      "slug": "rockfish-futtu-rockshore-tackle-winter",
-      "title": "甑島ロックショアゲームのタックルをサーフで試す——富津岬で冬の根魚と向き合ってみた",
-      "url": "https://growfolio-note.com/rockfish-futtu-rockshore-tackle-winter/",
+      "id": 644,
+      "slug": "trout-area-hirayako-lure-beginner",
+      "title": "長野の管理釣り場でトラウトルアー入門——平谷湖フィッシングスポットで半日試してきた",
+      "url": "https://growfolio-note.com/trout-area-hirayako-lure-beginner/",
       "categories": [
         "釣具レビュー・比較"
       ],
       "tags": [
-        "根魚",
-        "ロッド"
+        "トラウト",
+        "ルアー"
       ],
       "keywords": [
-        "RUN＆GUN SALT カゴシマケン・コシキジマ ロックショアゲーム"
+        "長野 県 ルアー フィッシング"
       ],
-      "recap": "2026年12月中旬、千葉県富津岬のテトラ際、朝5時45分〜7時半。根魚（カサゴ）狙い。シマノ ネッサBB S100M++バグアンツ2インチ（ジグヘッド7g）、PE1.5号+フロロ20lb。カサゴ20センチ強1匹キャッチ・バラシ1。フグ2匹。次回は同じ場所でジグヘッド5gと7gを比べて根掛かり回数と釣果の違いを確かめる。",
+      "recap": "長野県平谷村・平谷湖フィッシングスポット、12月上旬土曜午前9時〜正午、ニジマスをスプーン2.5g（ゴールド系）と小型クランク35mmで狙い、30cm前後数匹キャッチ。次回は同じスプーンでカラーローテーションの効果を確かめるか、千葉の冬サーフに戻って120Sと95Sを風のある日に投げ比べる。",
       "source": "auto",
-      "cluster": "log",
-      "published_at": "2026-12-18T04:13:20.743181+00:00"
+      "cluster": "other",
+      "published_at": "2026-12-22T05:48:25.462485+00:00"
     }
   ]
 }
