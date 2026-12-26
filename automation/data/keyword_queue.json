@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:15:29.626452+00:00",
+  "updated_at": "2026-12-26T21:14:36.618545+00:00",
   "keywords": [
     {
       "keyword": "ブランク バス釣り 再開 ロッド",
@@ -52,26 +52,6 @@
         "opportunity_hits": 0,
         "opportunity_ratio": 0.0
       }
-    },
-    {
-      "keyword": "長野 県 ルアー フィッシング",
-      "intent": "F",
-      "score": 97.8,
-      "status": "done",
-      "source": "serp_related",
-      "competition": "medium",
-      "cluster": "other",
-      "fingerprint": [
-        "lure"
-      ],
-      "serp": {
-        "authority_hits": 0,
-        "opportunity_hits": 0,
-        "opportunity_ratio": 0.0
-      },
-      "trend_fetched_at": "2026-12-22T05:45:24.677931+00:00",
-      "published_at": "2026-12-22T05:48:25.462485+00:00",
-      "post_url": "https://growfolio-note.com/trout-area-hirayako-lure-beginner/"
     },
     {
       "keyword": "メバル 堤防 夜 ジグ単",
@@ -425,6 +405,26 @@
       "existing_title": "木更津沖堤防のリールを帰宅後に分解清掃した話——スピニングの砂噛みをどこまで落とせるか",
       "reason": "entity+fuzzy shared=['reel'] fuzzy=58.82352941176471",
       "noted_at": "2026-10-16T03:24:43.429315+00:00"
+    },
+    {
+      "keyword": "長野 県 ルアー フィッシング",
+      "intent": "F",
+      "score": 97.8,
+      "status": "done",
+      "source": "serp_related",
+      "competition": "medium",
+      "cluster": "other",
+      "fingerprint": [
+        "lure"
+      ],
+      "serp": {
+        "authority_hits": 0,
+        "opportunity_hits": 0,
+        "opportunity_ratio": 0.0
+      },
+      "trend_fetched_at": "2026-12-22T05:45:24.677931+00:00",
+      "published_at": "2026-12-22T05:48:25.462485+00:00",
+      "post_url": "https://growfolio-note.com/trout-area-hirayako-lure-beginner/"
     },
     {
       "keyword": "ヒラメ サーフ 朝 シンキング",
