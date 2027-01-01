@@ -1,6 +1,26 @@
 {
-  "synced_at": "2026-12-22T05:45:15.141770+00:00",
+  "synced_at": "2027-01-01T05:39:03.088623+00:00",
   "posts": [
+    {
+      "id": 644,
+      "slug": "trout-area-hirayako-lure-beginner",
+      "title": "長野の管理釣り場でトラウトルアー入門——平谷湖フィッシングスポットで半日試してきた",
+      "url": "https://growfolio-note.com/trout-area-hirayako-lure-beginner/",
+      "categories": [
+        "釣具レビュー・比較"
+      ],
+      "tags": [
+        "トラウト",
+        "ルアー"
+      ],
+      "keywords": [
+        "長野 県 ルアー フィッシング"
+      ],
+      "recap": "長野県平谷村・平谷湖フィッシングスポット、12月上旬土曜午前9時〜正午、ニジマスをスプーン2.5g（ゴールド系）と小型クランク35mmで狙い、30cm前後数匹キャッチ。次回は同じスプーンでカラーローテーションの効果を確かめるか、千葉の冬サーフに戻って120Sと95Sを風のある日に投げ比べる。",
+      "source": "auto",
+      "cluster": "other",
+      "published_at": "2026-12-22T05:48:25.462485+00:00"
+    },
     {
       "id": 637,
       "slug": "rockfish-futtu-rockshore-tackle-winter",
@@ -302,24 +322,24 @@
       "published_at": "2026-10-10T11:42:35.132953+00:00"
     },
     {
-      "id": 644,
-      "slug": "trout-area-hirayako-lure-beginner",
-      "title": "長野の管理釣り場でトラウトルアー入門——平谷湖フィッシングスポットで半日試してきた",
-      "url": "https://growfolio-note.com/trout-area-hirayako-lure-beginner/",
+      "id": 650,
+      "slug": "bass-fishing-restart-spinning-rod-kasumigaura",
+      "title": "ブランク明けのバス釣り再開——霞ヶ浦水系でスピニングロッドを選び直した話",
+      "url": "https://growfolio-note.com/bass-fishing-restart-spinning-rod-kasumigaura/",
       "categories": [
         "釣具レビュー・比較"
       ],
       "tags": [
-        "トラウト",
-        "ルアー"
+        "ブラックバス",
+        "ロッド"
       ],
       "keywords": [
-        "長野 県 ルアー フィッシング"
+        "ブランク バス釣り 再開 ロッド"
       ],
-      "recap": "長野県平谷村・平谷湖フィッシングスポット、12月上旬土曜午前9時〜正午、ニジマスをスプーン2.5g（ゴールド系）と小型クランク35mmで狙い、30cm前後数匹キャッチ。次回は同じスプーンでカラーローテーションの効果を確かめるか、千葉の冬サーフに戻って120Sと95Sを風のある日に投げ比べる。",
+      "recap": "2027年1月、千葉〜茨城県境の北利根川護岸、午前8時すぎ、バス狙い、メジャークラフト ファーストキャスト スピニングULクラス＋フロロ4lb＋ジグヘッド1.8g＋2インチシャッドテール。30cm前後1匹・バラシ1。次回は同じロッドで小型シンキングシャッドを使い、沖めのレンジも探る。",
       "source": "auto",
-      "cluster": "other",
-      "published_at": "2026-12-22T05:48:25.462485+00:00"
+      "cluster": "method",
+      "published_at": "2027-01-01T05:41:24.276482+00:00"
     }
   ]
 }

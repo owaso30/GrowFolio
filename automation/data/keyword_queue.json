@@ -5,7 +5,7 @@
       "keyword": "ブランク バス釣り 再開 ロッド",
       "intent": "F",
       "score": 116.8,
-      "status": "pending",
+      "status": "done",
       "source": "curated_seed",
       "competition": "medium",
       "cluster": "method",
@@ -17,7 +17,10 @@
         "authority_hits": 1,
         "opportunity_hits": 1,
         "opportunity_ratio": 0.11
-      }
+      },
+      "trend_fetched_at": "2027-01-01T05:39:08.723198+00:00",
+      "published_at": "2027-01-01T05:41:24.276482+00:00",
+      "post_url": "https://growfolio-note.com/bass-fishing-restart-spinning-rod-kasumigaura/"
     },
     {
       "keyword": "ルアー タックル ブランク 再開",
