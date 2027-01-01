@@ -1,6 +1,26 @@
 {
-  "synced_at": "2027-01-01T05:39:03.088623+00:00",
+  "synced_at": "2027-01-01T23:23:50.234656+00:00",
   "posts": [
+    {
+      "id": 650,
+      "slug": "bass-fishing-restart-spinning-rod-kasumigaura",
+      "title": "ブランク明けのバス釣り再開——霞ヶ浦水系でスピニングロッドを選び直した話",
+      "url": "https://growfolio-note.com/bass-fishing-restart-spinning-rod-kasumigaura/",
+      "categories": [
+        "釣具レビュー・比較"
+      ],
+      "tags": [
+        "ブラックバス",
+        "ロッド"
+      ],
+      "keywords": [
+        "ブランク バス釣り 再開 ロッド"
+      ],
+      "recap": "2027年1月、千葉〜茨城県境の北利根川護岸、午前8時すぎ、バス狙い、メジャークラフト ファーストキャスト スピニングULクラス＋フロロ4lb＋ジグヘッド1.8g＋2インチシャッドテール。30cm前後1匹・バラシ1。次回は同じロッドで小型シンキングシャッドを使い、沖めのレンジも探る。",
+      "source": "auto",
+      "cluster": "method",
+      "published_at": "2027-01-01T05:41:24.276482+00:00"
+    },
     {
       "id": 644,
       "slug": "trout-area-hirayako-lure-beginner",
@@ -320,26 +340,6 @@
       "source": "local",
       "cluster": "rockfish-start",
       "published_at": "2026-10-10T11:42:35.132953+00:00"
-    },
-    {
-      "id": 650,
-      "slug": "bass-fishing-restart-spinning-rod-kasumigaura",
-      "title": "ブランク明けのバス釣り再開——霞ヶ浦水系でスピニングロッドを選び直した話",
-      "url": "https://growfolio-note.com/bass-fishing-restart-spinning-rod-kasumigaura/",
-      "categories": [
-        "釣具レビュー・比較"
-      ],
-      "tags": [
-        "ブラックバス",
-        "ロッド"
-      ],
-      "keywords": [
-        "ブランク バス釣り 再開 ロッド"
-      ],
-      "recap": "2027年1月、千葉〜茨城県境の北利根川護岸、午前8時すぎ、バス狙い、メジャークラフト ファーストキャスト スピニングULクラス＋フロロ4lb＋ジグヘッド1.8g＋2インチシャッドテール。30cm前後1匹・バラシ1。次回は同じロッドで小型シンキングシャッドを使い、沖めのレンジも探る。",
-      "source": "auto",
-      "cluster": "method",
-      "published_at": "2027-01-01T05:41:24.276482+00:00"
     }
   ]
 }
